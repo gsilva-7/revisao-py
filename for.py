@@ -157,29 +157,29 @@
 
 # EXERCICIO 10
 
-usuarios = []
+# usuarios = []
 
-for i in range(3):
+# for i in range(3):
 
-    user = input("Digite o usuário: ")
-    senha = input("Digite a senha: ")
+#     user = input("Digite o usuário: ")
+#     senha = input("Digite a senha: ")
 
-    usuario = {
-        "usuario": user,
-        "senha": senha
-    }
+#     usuario = {
+#         "usuario": user,
+#         "senha": senha
+#     }
 
-    usuarios.append(usuario)
+#     usuarios.append(usuario)
 
-for usuario in usuarios:
+# for usuario in usuarios:
 
-    print(f"Usuário: {usuario['usuario']}")
+#     print(f"Usuário: {usuario['usuario']}")
 
-    senhaDigitada = input("Digite a senha: ")
+#     senhaDigitada = input("Digite a senha: ")
 
-    if senhaDigitada != senha:
-        print("Senha inválida.")
-    else:
-        print("Senha correta.")
+#     if senhaDigitada != senha:
+#         print("Senha inválida.")
+#     else:
+#         print("Senha correta.")
 
     
